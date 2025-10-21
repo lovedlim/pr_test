@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="현직 개발자이자 콘텐츠 크리에이터 김태헌의 개인 브랜딩 포트폴리오. AI/ML 전문가, 유튜브 '퇴근후딴짓' 운영자">
+    <meta name="keywords" content="김태헌, 개발자, AI, 머신러닝, 유튜브, 퇴근후딴짓, SideOnAI, 포트폴리오">
+    <meta name="author" content="김태헌">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="김태헌 - 개발자 & 콘텐츠 크리에이터">
+    <meta property="og:description" content="AI/ML 전문가이자 유튜브 크리에이터 김태헌의 포트폴리오">
+    <meta property="og:type" content="website">
+    
+    <title>김태헌 - 개발자 & 콘텐츠 크리에이터</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <a href="#home">김태헌</a>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="메뉴 토글">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">홈</a></li>
+                <li><a href="#career" class="nav-link">경력</a></li>
+                <li><a href="#story" class="nav-link">스토리</a></li>
+                <li><a href="#skills" class="nav-link">기술</a></li>
+                <li><a href="#content" class="nav-link">콘텐츠</a></li>
+                <li><a href="#vision" class="nav-link">비전</a></li>
+                <li><a href="#contact" class="nav-link">연락</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="hero-greeting">안녕하세요,</span>
+                    <span class="hero-name">개발자 <strong>김태헌</strong>입니다</span>
+                </h1>
+                <p class="hero-subtitle">
+                    AI/ML 전문가 · 콘텐츠 크리에이터 · 저자
+                </p>
+                <p class="hero-description">
+                    기술로 세상을 바꾸고, 콘텐츠로 사람을 연결합니다
+                </p>
+                <div class="hero-cta">
+                    <a href="#resume" class="btn btn-primary" id="resumeBtn">
+                        <i class="fas fa-download"></i> 이력서 다운로드
+                    </a>
+                    <button class="btn btn-secondary" id="coffeeChatBtn">
+                        <i class="fas fa-coffee"></i> 커피챗 요청
+                    </button>
+                </div>
+                <div class="hero-scroll">
+                    <a href="#career" class="scroll-indicator">
+                        <i class="fas fa-chevron-down"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Career Section -->
+    <section id="career" class="section career-section">
+        <div class="container">
+            <h2 class="section-title">경력 & 이력</h2>
+            <p class="section-subtitle">실무 경험과 성과를 통해 성장해왔습니다</p>
+            
+            <div class="timeline">
+                <div class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-icon" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2023 - 현재</div>
+                        <h3>SideOnAI</h3>
+                        <h4>AI 개발자 & 창립 멤버</h4>
+                        <ul>
+                            <li>AI 기반 솔루션 설계 및 개발</li>
+                            <li>머신러닝 모델 최적화 및 프로덕션 배포</li>
+                            <li>팀 기술 리드 및 아키텍처 설계</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">TensorFlow</span>
+                            <span class="tag">AI/ML</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="100">
+                    <div class="timeline-icon" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2020 - 현재</div>
+                        <h3>유튜브 '퇴근후딴짓'</h3>
+                        <h4>콘텐츠 크리에이터</h4>
+                        <ul>
+                            <li>개발자 실무 경험 및 기술 콘텐츠 제작</li>
+                            <li>AI/ML 튜토리얼 및 프로젝트 공유</li>
+                            <li>개발 커뮤니티 활성화 및 멘토링</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span class="tag">콘텐츠</span>
+                            <span class="tag">교육</span>
+                            <span class="tag">커뮤니티</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="timeline-icon" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2021 - 2022</div>
+                        <h3>기술 서적 집필</h3>
+                        <h4>저자</h4>
+                        <ul>
+                            <li>AI/ML 실무 경험을 바탕으로 한 기술 서적 집필</li>
+                            <li>초보자를 위한 실용적인 가이드 제공</li>
+                            <li>온라인 서점 베스트셀러</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span class="tag">저술</span>
+                            <span class="tag">교육</span>
+                            <span class="tag">지식공유</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Story Section -->
+    <section id="story" class="section story-section">
+        <div class="container">
+            <h2 class="section-title">개발자 스토리</h2>
+            <p class="section-subtitle">왜 개발하고, 왜 콘텐츠를 만드는가</p>
+            
+            <div class="story-grid">
+                <div class="story-card" data-aos="fade-right">
+                    <div class="story-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>시작</h3>
+                    <p>
+                        코드 한 줄로 세상을 바꿀 수 있다는 믿음에서 시작했습니다. 
+                        작은 아이디어가 실제 제품이 되고, 사람들의 삶에 영향을 주는 과정이 매력적이었습니다.
+                    </p>
+                </div>
+
+                <div class="story-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="story-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3>성장</h3>
+                    <p>
+                        혼자 배우는 것에서 벗어나 함께 성장하는 것의 가치를 깨달았습니다. 
+                        유튜브와 저서를 통해 제 경험을 나누며 커뮤니티와 함께 발전하고 있습니다.
+                    </p>
+                </div>
+
+                <div class="story-card" data-aos="fade-left" data-aos-delay="200">
+                    <div class="story-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h3>비전</h3>
+                    <p>
+                        AI 기술로 더 많은 사람들이 창의적인 일에 집중할 수 있는 세상을 만들고 싶습니다. 
+                        기술은 도구일 뿐, 결국 중요한 건 사람입니다.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section skills-section">
+        <div class="container">
+            <h2 class="section-title">전문성 & 기술 스택</h2>
+            <p class="section-subtitle">다양한 기술로 문제를 해결합니다</p>
+            
+            <div class="certifications" data-aos="fade-up">
+                <h3>인증 & 자격</h3>
+                <div class="cert-grid">
+                    <div class="cert-card">
+                        <div class="cert-icon">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                        <h4>Kaggle Expert</h4>
+                        <p>데이터 사이언스 경진대회</p>
+                    </div>
+                    <div class="cert-card">
+                        <div class="cert-icon">
+                            <i class="fab fa-google"></i>
+                        </div>
+                        <h4>TensorFlow Developer</h4>
+                        <p>Google 공식 인증</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="skills-grid" data-aos="fade-up" data-aos-delay="100">
+                <div class="skill-category">
+                    <h3><i class="fas fa-robot"></i> AI/ML</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Python</span>
+                                <span class="skill-level">95%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 95%;" data-progress="95"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">TensorFlow/Keras</span>
+                                <span class="skill-level">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 90%;" data-progress="90"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">PyTorch</span>
+                                <span class="skill-level">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%;" data-progress="85"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Scikit-learn</span>
+                                <span class="skill-level">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 90%;" data-progress="90"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3><i class="fas fa-code"></i> Web Development</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">JavaScript</span>
+                                <span class="skill-level">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%;" data-progress="85"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">HTML/CSS</span>
+                                <span class="skill-level">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 90%;" data-progress="90"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">React</span>
+                                <span class="skill-level">80%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 80%;" data-progress="80"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Node.js</span>
+                                <span class="skill-level">75%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 75%;" data-progress="75"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3><i class="fas fa-database"></i> Data & Tools</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">SQL</span>
+                                <span class="skill-level">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%;" data-progress="85"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Git</span>
+                                <span class="skill-level">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 90%;" data-progress="90"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Docker</span>
+                                <span class="skill-level">80%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 80%;" data-progress="80"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">AWS</span>
+                                <span class="skill-level">75%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 75%;" data-progress="75"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Content Section -->
+    <section id="content" class="section content-section">
+        <div class="container">
+            <h2 class="section-title">저서 & 콘텐츠</h2>
+            <p class="section-subtitle">지식을 나누고 함께 성장합니다</p>
+            
+            <!-- Books -->
+            <div class="books-container" data-aos="fade-up">
+                <h3>저서</h3>
+                <div class="books-grid">
+                    <div class="book-card">
+                        <div class="book-cover">
+                            <div class="book-placeholder">
+                                <i class="fas fa-book"></i>
+                            </div>
+                        </div>
+                        <div class="book-info">
+                            <h4>AI/ML 실무 가이드</h4>
+                            <p class="book-description">
+                                실무에서 바로 활용할 수 있는 AI/ML 프로젝트 구축 노하우
+                            </p>
+                            <div class="book-links">
+                                <a href="#" class="btn btn-small">구매하기</a>
+                                <a href="#" class="btn btn-small btn-outline">자세히 보기</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="book-card">
+                        <div class="book-cover">
+                            <div class="book-placeholder">
+                                <i class="fas fa-book"></i>
+                            </div>
+                        </div>
+                        <div class="book-info">
+                            <h4>개발자를 위한 Python</h4>
+                            <p class="book-description">
+                                Python 기초부터 고급 활용까지, 실전 중심의 완벽 가이드
+                            </p>
+                            <div class="book-links">
+                                <a href="#" class="btn btn-small">구매하기</a>
+                                <a href="#" class="btn btn-small btn-outline">자세히 보기</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- YouTube -->
+            <div class="youtube-container" data-aos="fade-up" data-aos-delay="100">
+                <h3>유튜브 '퇴근후딴짓'</h3>
+                <div class="youtube-filters">
+                    <button class="filter-btn active" data-filter="all">전체</button>
+                    <button class="filter-btn" data-filter="ai">AI/ML</button>
+                    <button class="filter-btn" data-filter="web">웹개발</button>
+                    <button class="filter-btn" data-filter="career">커리어</button>
+                    <button class="filter-btn" data-filter="tutorial">튜토리얼</button>
+                </div>
+                <div class="youtube-grid" id="youtubeGrid">
+                    <!-- YouTube videos will be loaded here via JS -->
+                    <div class="video-card" data-category="ai">
+                        <div class="video-thumbnail">
+                            <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="YouTube video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                        </div>
+                        <div class="video-info">
+                            <h4>AI 프로젝트 시작하기</h4>
+                            <p>AI/ML 프로젝트를 처음 시작하는 분들을 위한 완벽 가이드</p>
+                        </div>
+                    </div>
+
+                    <div class="video-card" data-category="web">
+                        <div class="video-thumbnail">
+                            <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="YouTube video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                        </div>
+                        <div class="video-info">
+                            <h4>웹 개발 실전 팁</h4>
+                            <p>실무에서 바로 쓸 수 있는 웹 개발 노하우</p>
+                        </div>
+                    </div>
+
+                    <div class="video-card" data-category="career">
+                        <div class="video-thumbnail">
+                            <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="YouTube video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                        </div>
+                        <div class="video-info">
+                            <h4>개발자 커리어 로드맵</h4>
+                            <p>주니어에서 시니어까지, 개발자 성장 전략</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="youtube-cta">
+                    <a href="https://www.youtube.com/@퇴근후딴짓" target="_blank" class="btn btn-primary">
+                        <i class="fab fa-youtube"></i> 채널 구독하기
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vision Section -->
+    <section id="vision" class="section vision-section">
+        <div class="container">
+            <h2 class="section-title">비전 & 미래</h2>
+            <p class="section-subtitle">함께 만들어갈 내일</p>
+            
+            <div class="vision-grid">
+                <div class="vision-card" data-aos="zoom-in">
+                    <div class="vision-timeline">2024-2025</div>
+                    <div class="vision-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>SideOnAI 성장</h3>
+                    <p>
+                        AI 기반 SaaS 제품 출시 및 시장 확대. 
+                        실무에서 바로 활용 가능한 AI 도구를 개발하여 
+                        개발자들의 생산성을 혁신적으로 향상시킵니다.
+                    </p>
+                </div>
+
+                <div class="vision-card" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="vision-timeline">2025-2026</div>
+                    <div class="vision-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>커뮤니티 확장</h3>
+                    <p>
+                        온라인 교육 플랫폼 런칭 및 오프라인 밋업 정기 개최. 
+                        개발자들이 함께 배우고 성장할 수 있는 
+                        건강한 커뮤니티 생태계를 조성합니다.
+                    </p>
+                </div>
+
+                <div class="vision-card" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="vision-timeline">2026-2027</div>
+                    <div class="vision-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3>글로벌 진출</h3>
+                    <p>
+                        영문 콘텐츠 제작 및 글로벌 개발자 커뮤니티 참여. 
+                        한국 개발자의 경험과 노하우를 
+                        전 세계와 공유합니다.
+                    </p>
+                </div>
+            </div>
+
+            <div class="vision-quote" data-aos="fade-up" data-aos-delay="300">
+                <i class="fas fa-quote-left"></i>
+                <p>
+                    "기술은 혼자 발전하지 않습니다. 함께 배우고, 함께 성장하며, 함께 나아갈 때 
+                    비로소 세상을 바꾸는 힘이 됩니다. 여러분과 함께 그 여정을 걸어가고 싶습니다."
+                </p>
+                <span class="quote-author">- 김태헌</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <h2 class="section-title">연락하기</h2>
+            <p class="section-subtitle">함께 성장할 기회를 만들어가요</p>
+            
+            <div class="contact-grid">
+                <div class="contact-info" data-aos="fade-right">
+                    <h3>함께 이야기 나눠요</h3>
+                    <p>
+                        협업 제안, 기술 상담, 멘토링, 또는 그냥 커피 한잔 하며 
+                        개발 이야기를 나누고 싶으시다면 언제든 연락 주세요.
+                    </p>
+                    
+                    <div class="contact-methods">
+                        <a href="mailto:taeheon@example.com" class="contact-method">
+                            <i class="fas fa-envelope"></i>
+                            <span>taeheon@example.com</span>
+                        </a>
+                        <a href="https://www.youtube.com/@퇴근후딴짓" target="_blank" class="contact-method">
+                            <i class="fab fa-youtube"></i>
+                            <span>유튜브 '퇴근후딴짓'</span>
+                        </a>
+                        <a href="https://github.com/taeheon" target="_blank" class="contact-method">
+                            <i class="fab fa-github"></i>
+                            <span>GitHub</span>
+                        </a>
+                        <a href="https://www.linkedin.com/in/taeheon" target="_blank" class="contact-method">
+                            <i class="fab fa-linkedin"></i>
+                            <span>LinkedIn</span>
+                        </a>
+                    </div>
+
+                    <button class="btn btn-primary btn-large" id="coffeeChatBtnFooter">
+                        <i class="fas fa-coffee"></i> 커피챗 신청하기
+                    </button>
+                </div>
+
+                <div class="contact-visual" data-aos="fade-left">
+                    <div class="contact-card">
+                        <div class="contact-card-icon">
+                            <i class="fas fa-handshake"></i>
+                        </div>
+                        <h4>협업 문의</h4>
+                        <p>프로젝트 협업이나 기술 자문이 필요하신가요?</p>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-card-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <h4>멘토링</h4>
+                        <p>개발자로 성장하는 과정에서 도움이 필요하신가요?</p>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-card-icon">
+                            <i class="fas fa-microphone"></i>
+                        </div>
+                        <h4>강연/세미나</h4>
+                        <p>기술 강연이나 워크샵을 준비하고 계신가요?</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>김태헌</h3>
+                    <p>개발자 · 크리에이터 · 저자</p>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="footer-section">
+                        <h4>바로가기</h4>
+                        <ul>
+                            <li><a href="#home">홈</a></li>
+                            <li><a href="#career">경력</a></li>
+                            <li><a href="#skills">기술</a></li>
+                            <li><a href="#content">콘텐츠</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-section">
+                        <h4>소셜 미디어</h4>
+                        <div class="social-links">
+                            <a href="https://www.youtube.com/@퇴근후딴짓" target="_blank" aria-label="YouTube">
+                                <i class="fab fa-youtube"></i>
+                            </a>
+                            <a href="https://github.com/taeheon" target="_blank" aria-label="GitHub">
+                                <i class="fab fa-github"></i>
+                            </a>
+                            <a href="https://www.linkedin.com/in/taeheon" target="_blank" aria-label="LinkedIn">
+                                <i class="fab fa-linkedin"></i>
+                            </a>
+                            <a href="mailto:taeheon@example.com" aria-label="Email">
+                                <i class="fas fa-envelope"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 김태헌. All rights reserved.</p>
+                <p>Built with ❤️ using Vibe Coding</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Coffee Chat Modal -->
+    <div class="modal" id="coffeeChatModal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose" aria-label="닫기">
+                <i class="fas fa-times"></i>
+            </button>
+            
+            <div class="modal-header">
+                <i class="fas fa-coffee modal-icon"></i>
+                <h2>커피챗 신청</h2>
+                <p>함께 이야기 나누고 싶은 주제를 알려주세요</p>
+            </div>
+            
+            <form class="coffee-chat-form" id="coffeeChatForm">
+                <div class="form-group">
+                    <label for="name">이름 *</label>
+                    <input type="text" id="name" name="name" required placeholder="홍길동">
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">이메일 *</label>
+                    <input type="email" id="email" name="email" required placeholder="your@email.com">
+                </div>
+                
+                <div class="form-group">
+                    <label for="topic">희망 주제 *</label>
+                    <select id="topic" name="topic" required>
+                        <option value="">주제를 선택해주세요</option>
+                        <option value="career">커리어 상담</option>
+                        <option value="technical">기술 논의</option>
+                        <option value="collaboration">협업 제안</option>
+                        <option value="mentoring">멘토링</option>
+                        <option value="other">기타</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="message">상세 내용 *</label>
+                    <textarea id="message" name="message" rows="5" required placeholder="이야기 나누고 싶은 내용을 자유롭게 작성해주세요"></textarea>
+                </div>
+                
+                <div class="form-group">
+                    <label for="contact">선호하는 연락 방법</label>
+                    <input type="text" id="contact" name="contact" placeholder="예: 이메일, 전화번호 등">
+                </div>
+                
+                <button type="submit" class="btn btn-primary btn-large">
+                    <i class="fas fa-paper-plane"></i> 신청하기
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-to-top" id="scrollToTop" aria-label="맨 위로">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
+

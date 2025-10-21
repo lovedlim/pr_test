@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+# 검색 엔진 크롤링 허용
+Disallow: /assets/resume/
+
+# Sitemap 위치
+Sitemap: https://yourdomain.com/sitemap.xml
+
